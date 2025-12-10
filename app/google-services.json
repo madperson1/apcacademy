@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "454045301878",
+    "firebase_url": "https://physics-care-default-rtdb.firebaseio.com",
+    "project_id": "physics-care",
+    "storage_bucket": "physics-care.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454045301878:android:1bda3eca038ba0c5e07357",
+        "android_client_info": {
+          "package_name": "com.apcacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "454045301878-01tnoeaks81c5jvt26gkkqt6ho9vanmf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcGZhACR9TRIZRXU4IPXaTT_vOolBssYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "454045301878-01tnoeaks81c5jvt26gkkqt6ho9vanmf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

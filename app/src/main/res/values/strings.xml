@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APC Academy</string>
+    <string name="app_tagline">Caring Your Physics Journey</string>
+    
+    <!-- Authentication -->
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your physics journey</string>
+    <string name="logout">Logout</string>
+    <string name="complete_registration">Complete Registration</string>
+    
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="chapters">Chapters</string>
+    <string name="shop">Shop</string>
+    <string name="profile">Profile</string>
+    <string name="live">Live Class</string>
+    <string name="upload">Upload</string>
+    <string name="students">Students</string>
+    <string name="sessions">Sessions</string>
+    
+    <!-- Hero Section -->
+    <string name="hero_title">Caring Your Physics Journey</string>
+    <string name="hero_subtitle">Master SSC Physics with comprehensive lessons, interactive quizzes, and expert guidance. Explore the fascinating world of physics with APC Academy.</string>
+    <string name="explore_chapters">Explore Chapters</string>
+    
+    <!-- Chapters (Bengali) -->
+    <string name="chapter_1">পদার্থবিজ্ঞান ও পরিমাপ</string>
+    <string name="chapter_2">গতি</string>
+    <string name="chapter_3">বল</string>
+    <string name="chapter_4">কাজ, ক্ষমতা ও শক্তি</string>
+    <string name="chapter_5">পদার্থের অবস্থা</string>
+    <string name="chapter_6">তাপ ও তাপগতিবিদ্যা</string>
+    <string name="chapter_7">তরঙ্গ ও শব্দ</string>
+    <string name="chapter_8">আলো</string>
+    <string name="chapter_9">স্থির তড়িৎ</string>
+    <string name="chapter_10">চল তড়িৎ</string>
+    <string name="chapter_11">চৌম্বকত্ব</string>
+    <string name="chapter_12">আধুনিক পদার্থবিজ্ঞান</string>
+    <string name="chapter_13">জ্যোতির্বিদ্যা</string>
+    <string name="chapter_14">পরিবেশের পদার্থবিজ্ঞান</string>
+    
+    <!-- Shop -->
+    <string name="session_shop">Session Shop</string>
+    <string name="shop_subtitle">Purchase a session to get access to all chapters and video lectures.</string>
+    <string name="admin_access">Admin Access - All sessions unlocked</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="view_content">View Content</string>
+    <string name="access_all_chapters">Access to all 14 chapters</string>
+    <string name="hd_videos">HD Videos</string>
+    <string name="lifetime">Lifetime</string>
+    <string name="support">Support</string>
+    <string name="bdt">BDT</string>
+    <string name="owned">Owned</string>
+    <string name="price_format">৳%s</string>
+    
+    <!-- Lectures -->
+    <string name="lectures">Lectures</string>
+    <string name="no_lectures">No lectures available yet.</string>
+    <string name="purchase_required">Purchase Required</string>
+    <string name="purchase_required_message">You need to purchase this session to access the lectures.</string>
+    <string name="go_to_shop">Go to Shop</string>
+    
+    <!-- Comments -->
+    <string name="comments">Comments</string>
+    <string name="add_comment">Add a comment…</string>
+    <string name="post">Post</string>
+    <string name="reply">Reply</string>
+    <string name="delete">Delete</string>
+    <string name="hide">Hide</string>
+    <string name="show">Show</string>
+    
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="institution">Institution</string>
+    <string name="phone">Phone</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="payment_history">Payment History</string>
+    <string name="no_payments">No payment history yet.</string>
+    
+    <!-- Live Class -->
+    <string name="no_live_class">No live class is currently active.</string>
+    <string name="live_now">LIVE NOW</string>
+    <string name="start_live">Start Live Class</string>
+    <string name="end_stream">End Stream</string>
+    
+    <!-- Network -->
+    <string name="no_internet">No Internet Connection</string>
+    <string name="video_requires_internet">Video playback requires an internet connection.</string>
+    <string name="retry">Retry</string>
+    
+    <!-- Loading -->
+    <string name="loading">Loading…</string>
+    <string name="loading_sessions">Loading sessions…</string>
+    <string name="loading_lectures">Loading lectures…</string>
+    
+    <!-- Admin -->
+    <string name="add_lecture">Add Lecture</string>
+    <string name="lecture_title">Lecture Title</string>
+    <string name="youtube_video_id">YouTube Video ID</string>
+    <string name="select_chapter">Select Chapter</string>
+    <string name="select_session">Select Session</string>
+    <string name="grant_access">Grant Access</string>
+    <string name="revoke_access">Revoke Access</string>
+    <string name="ban_user">Ban User</string>
+    <string name="unban_user">Unban User</string>
+    <string name="create_session">Create Session</string>
+    <string name="session_name">Session Name</string>
+    <string name="session_price">Session Price</string>
+    
+    <!-- Errors -->
+    <string name="error_occurred">An error occurred</string>
+    <string name="try_again">Try Again</string>
+    <string name="account_banned">Your account has been suspended. Please contact support.</string>
+</resources>

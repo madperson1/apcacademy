@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors (from website CSS) -->
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#283593</color>
+    <color name="secondary">#FFD700</color>
+    
+    <!-- Background Colors -->
+    <color name="light">#F8F9FA</color>
+    <color name="dark">#121212</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <!-- Text Colors -->
+    <color name="text_light">#F5F5F5</color>
+    <color name="text_dark">#212529</color>
+    <color name="text_secondary">#6C757D</color>
+    
+    <!-- Status Colors -->
+    <color name="danger">#D93025</color>
+    <color name="success">#2E7D32</color>
+    <color name="info">#1976D2</color>
+    <color name="warning">#FF9800</color>
+    
+    <!-- Session Card Gradients (start colors) -->
+    <color name="gradient_purple_start">#667EEA</color>
+    <color name="gradient_purple_end">#764BA2</color>
+    <color name="gradient_pink_start">#F093FB</color>
+    <color name="gradient_pink_end">#F5576C</color>
+    <color name="gradient_blue_start">#4FACFE</color>
+    <color name="gradient_blue_end">#00F2FE</color>
+    <color name="gradient_green_start">#43E97B</color>
+    <color name="gradient_green_end">#38F9D7</color>
+    <color name="gradient_orange_start">#FA709A</color>
+    <color name="gradient_orange_end">#FEE140</color>
+    
+    <!-- Chapter Card Colors -->
+    <color name="chapter_1">#E91E63</color>
+    <color name="chapter_2">#9C27B0</color>
+    <color name="chapter_3">#673AB7</color>
+    <color name="chapter_4">#3F51B5</color>
+    <color name="chapter_5">#2196F3</color>
+    <color name="chapter_6">#00BCD4</color>
+    <color name="chapter_7">#009688</color>
+    <color name="chapter_8">#4CAF50</color>
+    <color name="chapter_9">#8BC34A</color>
+    <color name="chapter_10">#FF9800</color>
+    <color name="chapter_11">#FF5722</color>
+    <color name="chapter_12">#795548</color>
+    <color name="chapter_13">#607D8B</color>
+    <color name="chapter_14">#9E9E9E</color>
+</resources>
